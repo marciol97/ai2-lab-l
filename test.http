@@ -1,0 +1,38 @@
+@baseUrl = http://localhost:41426/todos
+
+### 1. GET list of tasks
+GET {{baseUrl}}
+Accept: application/json
+
+### 2. POST new task
+POST {{baseUrl}}
+Content-Type: application/json
+
+{
+  "title": "First Task",
+  "deadline": "2030-01-01",
+  "completed": false,
+  "archived": false
+}
+
+### 3. PUT update task - completed
+PUT {{baseUrl}}/NU3DwvUz-b8
+Content-Type: application/json
+
+{
+  "title": "First Task",
+  "deadline": "2030-01-01",
+  "completed": true,
+  "archived": false
+}
+
+### 4. PUT update task - archived
+PUT {{baseUrl}}/NU3DwvUz-b8
+Content-Type: application/json
+
+{
+  "title": "First Task",
+  "deadline": "2030-01-01",
+  "completed": true,
+  "archived": true
+}
